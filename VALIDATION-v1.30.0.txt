@@ -1,0 +1,52 @@
+EVRIMA TRAILGUIDE 1.30.0 - STABLE VALIDATION
+December 19, 2026
+Windows x64, Windows 10 build 19041 or later. Includes the .NET 10 runtime.
+Application and setup file version 1.30.0.11
+
+PACKAGE
+EvrimaTrailguide-Setup-1.30.0.exe
+172982750 bytes
+SHA-256 46D4A447713D55589F830962D215B033346248177524EDE5C5465BA331512C5B
+
+EvrimaTrailguide-1.30.0-Windows.zip
+172527275 bytes
+SHA-256 AF34B2616A866C9FA67BAE070E8FB12640AE1352929BD7E5F2F5C480BCCEB83B
+
+The ZIP contains the same installer, its checksum, README, license and notices.
+The binary is unsigned. On December 19, Microsoft Defender reported no threats
+in the installer, ZIP and application folder with security intelligence
+1.467.78.0. This local check cannot guarantee future results. Keep protection
+enabled and use the download links and checksums from this release.
+
+TESTS
+3,203 automated tests passed, zero failed or skipped. The release suite passed
+with the optional reviewed December map and again with bundled map assets only.
+The test suite covers coordinate parsing, OCR, history and saves, update checks,
+navigation, growth references, HP safeguards, mutations, combat and recovery.
+Headless layout passes covered 106 navigation checks, 414 mini-map checks,
+415 all-tab checks and separate combat and eight-page expedition workflows.
+An additional 150 layout checks exercised Baryonyx across three layouts.
+The 24 gallery screenshots use isolated sample profiles, bundled map layers
+and the stable 1.30.0 interface. These are UI examples, not live game captures.
+
+UPGRADE
+The current-user upgrade from 1.30.0-dev.10 completed with exit code 0.
+The main executable, updater and 119 data files matched the build. Profile
+files retained their previous hashes. Desktop, Start menu and taskbar links
+were checked. Testing did not cover every Windows version or all-users setup.
+
+GAME AND MAP SCOPE
+Reviewed the public Evrima 0.22.198 announcement against local Steam build
+27525491. Estimates combine earlier offline reference data with community
+milestones. They do not certify current game internals, unreported server
+changes, exact intermediate aging or stamina penalties, or every contact type.
+The 23 numerical species models cover growth before post-100% decay. Baryonyx
+is guide-only for live HP and combat. Scenarios are separate from live readings.
+Live HP falls back to wound status above 75% growth and on unverified builds.
+The Prime eligibility deadline is 75%. Check the fourth slot at 100%.
+
+Gateway uses an older bundled terrain image with corrected marker layers.
+The December terrain, water and resource survey stay outside this download.
+Mapped visits cannot confirm credit or active migration. Two zone boundaries
+and the extent of the new dome openings still need field verification.
+Only use external companion tools where your server allows them.
