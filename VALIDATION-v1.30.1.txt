@@ -1,0 +1,63 @@
+EVRIMA TRAILGUIDE 1.30.1 — STABLE VALIDATION
+December 28, 2026
+Windows x64, Windows 10 build 19041 or later. Includes the .NET 10 runtime.
+Application and installer file version 1.30.1.0
+
+DOWNLOADS
+
+EvrimaTrailguide-Setup-1.30.1.exe
+172,994,427 bytes
+SHA-256 657C649BEB83131C6EF5C00C53AFF4BB5209355F5F6412552CB636A42790790F
+
+EvrimaTrailguide-1.30.1-Windows.zip
+172,538,313 bytes
+SHA-256 47507EAB4F041E804CD72AEA73F745BF903E2B7B856602EA7D83EC5340E0D326
+
+The ZIP includes the identical installer, its checksum, README, license and
+third-party notices. The installer is unsigned. A local Microsoft Defender
+scan on December 28 found no threats in the installer, ZIP or application
+folder using security intelligence 1.469.1.0. A scan cannot guarantee safety.
+Keep Windows protection enabled.
+
+TEST COVERAGE
+
+All 3,278 automated tests passed with the optional local Gateway layers
+and again with the bundled map alone. Neither run had skipped tests.
+The exact installer build also passed the full release suite.
+
+The two combat calculators agreed across 79,380 event scenarios. All 368
+survival checks passed. They cover health and blood limits, active wounds at
+zero blood, lethal hits, and changes to bleed rate as HP drops. The growth
+checks compared 18,446 samples across 23 species and both elder paths,
+with no discrepancies across 175,168 comparisons.
+
+Headless UI checks passed for navigation (109), the mini-map (414) and
+all tabs (439), including the scenario drawer and compact layout. Separate
+checks covered the combat and expedition workflows. All 27 gallery images
+show actual 1.30.1 controls with isolated sample profiles. The mini-map
+health example uses a SAMPLE label. No player profile or live gameplay
+capture is part of the gallery.
+
+INSTALLATION
+
+The current-user upgrade from 1.30.0 completed successfully. All 121 files
+matched the tested package. No profile file changed during installation.
+Five shortcuts resolved to 1.30.1. The installed executable opened and
+closed successfully with an isolated demo profile. The installation check
+covered one Windows system and a current-user install.
+
+REFERENCE LIMITS
+
+Reviewed against Evrima 0.22.198, Steam build 27525491. Bleed-to-HP,
+wounded severity and stamina costs follow the reviewed client defaults.
+Live servers can change behavior. Movement, resistance, growth and individual
+attack references also use earlier data and community observations. Direct
+event counts exclude bleeding. The two possible wound totals at empty blood
+are alternatives. The aging clock estimates timing from default growth time.
+Damage and growth estimates exclude the exact post-growth decline penalties.
+Baryonyx has guide entries, with live HP and matchup calculations unavailable.
+
+The public installer includes August Gateway terrain. December layers are
+optional local files. Three zone boundaries differ from the community map.
+Verify drinking access, routes and migration credit in game. Follow server
+rules for overlays and companion apps.
